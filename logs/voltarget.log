@@ -1,0 +1,23 @@
+2026-06-05 12:03:20,308 [INFO] voltarget: ======================================================================
+2026-06-05 12:03:20,308 [INFO] voltarget:   VolTarget Bot  |  Volatility Targeting  |  📄 PAPER
+2026-06-05 12:03:20,308 [INFO] voltarget:   2026-06-05  Capital: ₹100,000 → Target: ₹10,00,000
+2026-06-05 12:03:20,308 [INFO] voltarget:   Strategy: Vol Regime + GARCH + HTF | Target σ=0.8%/day
+2026-06-05 12:03:20,308 [INFO] voltarget: ======================================================================
+2026-06-05 12:03:20,308 [INFO] voltarget:   L1:YFinance  L2:VolSignal+GARCH  L3:VIX+ADX+Session
+2026-06-05 12:03:20,308 [INFO] voltarget:   L4:VolTarget-Sizing  L5:BS-Paper  L6:Pyfolio
+2026-06-05 12:03:20,308 [INFO] voltarget: ======================================================================
+2026-06-05 12:03:20,309 [INFO] trade_logger: DB ready: data/voltarget_trades.db
+2026-06-05 12:03:20,309 [INFO] voltarget: Warming up data layer...
+2026-06-05 12:03:21,836 [INFO] data_layer: Fetched ^NSEI (5m) → 4164 bars
+2026-06-05 12:03:22,104 [INFO] data_layer: Fetched ^NSEI (15m) → 1389 bars
+2026-06-05 12:03:22,104 [INFO] data_layer: Warmup: NIFTY ✅
+2026-06-05 12:03:22,346 [INFO] data_layer: Fetched ^NSEBANK (5m) → 4164 bars
+2026-06-05 12:03:22,586 [INFO] data_layer: Fetched ^NSEBANK (15m) → 1389 bars
+2026-06-05 12:03:22,586 [INFO] data_layer: Warmup: BANKNIFTY ✅
+2026-06-05 12:03:22,586 [INFO] voltarget: Ready. Capital ₹100,000 | Paper=True
+2026-06-05 12:03:24,251 [INFO] voltarget: [SCAN 12:03] cap=₹100,000 pnl=+0 open=none dd=0.0%
+2026-06-05 12:04:25,089 [INFO] voltarget: [SCAN 12:04] cap=₹100,000 pnl=+0 open=none dd=0.0%
+2026-06-05 12:03:38,156 [INFO] voltarget: [SCAN 12:03] cap=₹100,000 pnl=+0 open=none dd=0.0%
+2026-06-05 12:04:25,089 [INFO] voltarget: [SCAN 12:04] cap=₹100,000 pnl=+0 open=none dd=0.0%
+2026-06-05 12:04:39,029 [INFO] voltarget: [SCAN 12:04] cap=₹100,000 pnl=+0 open=none dd=0.0%
+2026-06-05 12:04:39,029 [INFO] voltarget: [SCAN 12:04] cap=₹100,000 pnl=+0 open=none dd=0.0%
